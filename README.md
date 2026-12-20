@@ -6,7 +6,7 @@ Live: https://clio-design.vercel.app
 ## Structure
 ```
 /                     Project overview (case page)
-/site/                Responsive prototype (wireframe images)
+/site/                Responsive prototype built to match the design screens
 /design/              Original design screens (full resolution)
 /design/web/          Web-optimized copies used on the overview page
 ```
@@ -19,6 +19,7 @@ Live: https://clio-design.vercel.app
 | 04 | Product Detail | `design/04-product-detail.jpg` |
 
 ## Prototype features
+- Built to match `design/` 1:1 — photos, logos, shade table and detail content are cropped from the design screens (`site/img/`)
 - Pages: Main (wordmark intro animation), Collection (line tabs), Shop All, Product Detail, About, Search
 - Option select with quantity & live total, shade guide → option select
 - Cart drawer (localStorage), KRW ↔ USD toggle
